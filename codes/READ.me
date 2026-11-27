@@ -1,0 +1,32 @@
+# Istruzioni per l'esecuzione dei codici
+
+## 'train.py':
+
+1. **Eseguire il training e caricare un modello già esistente:**
+
+Utilizza questo comando per avviare il training utilizzando un modello già esistente.
+
+python train.py --load_model
+
+2. **Eseguire il training e caricare il buffer:**
+Utilizza questo comando per avviare il training e caricare i dati del buffer.
+
+python train.py --load_buffer
+
+3. **Eseguire il training e non salvare il buffer:**
+Utilizza questo comando per avviare il training senza salvare i dati nel buffer.
+
+python train.py --no_buffer
+
+## 'test.py':
+
+1. **Caricare il modello e testarlo:**
+Utilizza questo comando per caricare il modello salvato e eseguire il testing.
+
+python test.py --load_model
+
+2. **Caricare il modello, il buffer e testare:**
+Utilizza questo comando per caricare sia il modello che i dati nel buffer e eseguire il testing.
+
+python test.py --load_model --load_buffer
+---
